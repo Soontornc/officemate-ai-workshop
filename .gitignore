@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Docker
+.docker/
+
+# Data (ไม่ upload ไฟล์ใหญ่)
+data/*.pdf
+!data/.gitkeep
+
+# UV
+.uv/
+uv.lock
